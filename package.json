@@ -1,0 +1,23 @@
+{
+  "name": "boltrpc-viem-starter",
+  "version": "1.0.0",
+  "description": "Quickstart for using viem with BoltRPC endpoints. Includes multi-network parallel calls, retry config, latency benchmarks.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "multi": "node src/multi-network.js",
+    "failover": "node src/failover.js",
+    "benchmark": "node src/benchmark.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "viem": "^2.21.0"
+  },
+  "license": "MIT",
+  "homepage": "https://boltrpc.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BoltRPC/boltrpc-viem-starter"
+  }
+}
